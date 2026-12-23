@@ -1,4 +1,3 @@
-AI-based README
 # Prokaryotic ORF Annotation Tool
 
 ## Overview
